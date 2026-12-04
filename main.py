@@ -75,6 +75,7 @@ def S(b,s,d,a,e,y):
  def r(m):
   z=10000 if n and m==n[2] else 0
   if abs(R[m[1]]-R[m[0]])==2:z+=400*len(m)
+  if abs(b[m[0]])==1 and R[m[-1]]in(0,7):z+=150
   if K2.get(y)==m:z+=90
   return-z
  v.sort(key=r);w=-999999;g=v[0];o=a
