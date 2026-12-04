@@ -1,15 +1,17 @@
-# Tiny Checkers Engine
+# tiny-checkers-engine
 
-A checkers engine (8x8 English draughts) in under 4 KB of Python, built for
-the make.fun bounty "The strongest checkers engine in 4 KB of Python".
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/KIM7667/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/KIM7667/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-`main.py` is the whole engine: negamax alpha-beta with a transposition table,
-killer-move ordering, capture-only quiescence and a material + piece-square
-evaluation, searching to a fixed node budget (never a clock, so replays are
-deterministic). It plays through the env at `MAKEFUN_ENV_URL`.
+A checkers engine (8x8 English draughts) in under 4 KB of Python: negamax alpha-beta with a transposition table, killer-move ordering, capture-only quiescence and a material + piece-square evaluation, searching to a fixed node budget so replays are deterministic.
 
-## Files
+## Run it
 
-- `main.py` — the engine (<= 4,096 bytes)
-- `LICENSE` — MIT
-- `.makefun/owner.json` — wallet claim file
+```sh
+MAKEFUN_ENV_URL=http://127.0.0.1:18080 python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=heefpym9&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
